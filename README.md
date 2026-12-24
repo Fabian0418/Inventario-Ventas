@@ -4,7 +4,7 @@ Sistema web de **inventario y punto de venta** para una bodega o tienda pequeña
 
 Backend en **FastAPI + SQLAlchemy**, base de datos SQL y un frontend ligero en HTML/CSS/JavaScript sin frameworks.
 
-> 🔗 **Demo:** _(agrega aquí el enlace de Render cuando lo publiques)_
+> 🔗 **Demo:** https://inventario-ventas-ddi3.onrender.com_
 > Usuarios de prueba: `admin / admin123` y `vendedor / vendedor123`
 
 ## ✨ Funcionalidades
